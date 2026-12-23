@@ -18,7 +18,7 @@ Create this as your own public **`level1-capstone`** repository and keep the sam
 | Week 7 entry                         | Repository root URL to submit                                                                               | Work                                                                          |
 | ------------------------------------ | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
 | Assignment 1 — Week 6 daily reuse   | [github.com/richie101883/level_1_week_6/tree/main](https://github.com/richie101883/level_1_week_6/tree/main) | Original Days 26–30 daily tasks; completed work can be resubmitted unchanged |
-| Assignment 2 — capstone preparation | [github.com/richie101883/Week_8_Capstone](https://github.com/richie101883/Week_8_Capstone)                   | These specification/test/build plans and placeholders                         |
+| Assignment 2 — capstone preparation | [github.com/richie101883/level1-oct2026-capstone](https://github.com/richie101883/level1-oct2026-capstone)   | These specification/test/build plans and placeholders                         |
 
 Replace `USERNAME` with your own username. The two URLs **differ**. Submit only the relevant root URL to each Moodle entry and complete both final submission actions. Do not upload a ZIP, screenshot, video, folder/file link, or only a live URL. Do not copy Week 6 exercises into this capstone repository, and do not create a replacement capstone repository in Week 8.
 

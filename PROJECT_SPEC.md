@@ -51,21 +51,23 @@ Plan your own thematic values. Keep `title` and `topic` as strings and `minutes`
 
 Plan a **required fictional nickname** and an **optional title query** together. Put `novalidate` on the planned form so the browser does not stop submission before JavaScript trims/validates the nickname. The nickname remains a required application rule. Returning focus to an invalid input is recommended; a new focus feature is not an extra preparation criterion.
 
-| Starting condition/action                                    | Required future behavior                                                                                       | My planned wording/element/function names |
-| ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
-| Initial page                                                 | All three records and count 3; no personalized greeting yet                                                    | Say in plain english what each page has   |
-| Empty or spaces-only nickname, even after a valid submission | Clear old personalized greeting, show helpful feedback, restore all three/count 3, and do not run query search | TODO                                      |
-| Valid nickname with surrounding spaces                       | Use the trimmed nickname as safe literal greeting text; apply current query                                    | TODO                                      |
-| Valid nickname plus a matching query                         | Show only matching records and their count                                                                     | TODO                                      |
-| Valid nickname plus no-match query                           | Remove old rows, show zero count and useful recovery feedback                                                  | TODO                                      |
-| Valid nickname plus empty/spaces-only query                  | Return/render all three records in a new array                                                                 | TODO                                      |
-| Repeated submit or Enter                                     | Prevent default navigation; read current values; replace prior rows; preserve source                           | TODO                                      |
+| Starting condition/action                                    | Required future behavior                                                                                       | My planned wording/element/function names             |
+| ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
+| Initial page                                                 | All three records and count 3; no personalized greeting yet                                                    | Richie the boat fixer...                              |
+| Empty or spaces-only nickname, even after a valid submission | Clear old personalized greeting, show helpful feedback, restore all three/count 3, and do not run query search | Please enter a fictional nickname.                    |
+| Valid nickname with surrounding spaces                       | Use the trimmed nickname as safe literal greeting text; apply current query                                    | Welcome RIchard!                                      |
+| Valid nickname plus a matching query                         | Show only matching records and their count                                                                     | Welcome, richard!  Search complete. Showing 1 of 3. |
+| Valid nickname plus no-match query                           | Remove old rows, show zero count and useful recovery feedback                                                  | Welcome, richard! Search complete. Showing 3 of 3.    |
+| Valid nickname plus empty/spaces-only query                  | Return/render all three records in a new array                                                                 | Welcome, richard! Search complete. Showing 3 of 3.    |
+| Repeated submit or Enter                                     | Prevent default navigation; read current values; replace prior rows; preserve source                           | Welcome, richard! Search complete. Showing 3 of 3.    |
 
-- Planned parameterized search name/parameters/return: TODO
-- Search pattern: trim/lowercase query, compare lowercased `title.includes(...)`, explicit `for...of`/`push`, new returned array, no source mutation or DOM updates inside search.
-- Planned renderer name/parameter: TODO
+###### - Planned parameterized search name/parameters/return: TODO
+
+###### - Search pattern: trim/lowercase query, compare lowercased `title.includes(...)`, explicit `for...of`/`push`, new returned array, no source mutation or DOM updates inside search.
+
+- Planned renderer name/parameter: renderWorkshops(items, message)
 - Render pattern: clear once before loop, create fresh elements, set `textContent`, append, count supplied results, polite/no-match feedback.
-- Planned submit handler and current-value flow: TODO
+- Planned submit handler and current-value flow:  `handleSubmit(event)`, attached with `addEventListener("submit", handleSubmit)`
 - Explicit Clear button: optional and ungraded; it is not part of this required preparation contract.
 
 ## Observable acceptance criteria
@@ -83,8 +85,8 @@ These supplied baseline criteria are the common target. Customize the content/da
 
 ## Scope boundaries and unresolved question
 
-- Features deliberately excluded: TODO
-- One question for instructor review: TODO
+- Features deliberately excluded: Ability to create nickname with all characters
+- One question for instructor review: How to do above
 
 No functional implementation or live deployment is due in Week 7. APIs, storage, backend/accounts/payments/frameworks and new packages are outside the required scope. Week 8 deadline, final rubric, and defense logistics are to be announced.
 
