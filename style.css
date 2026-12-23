@@ -1,0 +1,35 @@
+* { 
+    box-sizing: border-box; 
+}
+
+body { 
+    margin: 0; font-family: sans-serif; line-height: 1.5; color: #1f2430; background: #f1f8fb; 
+}
+
+nav { 
+    display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0.75rem; background: #0b4f6c; 
+}
+
+nav a { 
+    color: #fff; padding: 0.25rem 0.5rem; 
+}
+
+main { 
+    max-width: 40rem; margin: 0 auto; padding: 1rem; overflow-wrap: anywhere; 
+}
+
+img { 
+    max-width: 100%; height: auto; 
+}
+
+form { 
+    display: grid; gap: 0.5rem; 
+}
+
+input, button { 
+    font: inherit; padding: 0.5rem; width: 100%; 
+}
+
+a:focus-visible, input:focus-visible, button:focus-visible { 
+    outline: 3px solid #e07a00; outline-offset: 2px; 
+}

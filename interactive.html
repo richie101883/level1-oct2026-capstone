@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Richie the Boat Fixer: Workshop finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav aria-label="Main">
+    <a href="index.html">Profile</a>
+    <a href="story.html">Story</a>
+    <a href="interactive.html">Workshop finder</a>
+  </nav>
+  <main>
+    <h1>Workshop finder</h1>
+    <form id="finder" novalidate>
+      <label for="nickname">Fictional nickname (required)</label>
+      <input id="nickname" autocomplete="off">
+      <label for="query">Title contains (optional)</label>
+      <input id="query" autocomplete="off">
+      <button type="submit">Find workshops</button>
+    </form>
+    <p id="greeting" aria-live="polite"></p>
+    <p id="feedback" role="status"></p>
+    <ul id="results"></ul>
+    <script src="script.js"></script>
+  </main>
+</body>
+</html>
